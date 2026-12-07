@@ -12,7 +12,7 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <code>2,092 contributions</code> · <code>748 commits</code><br>
+  <code>2,070 contributions</code> · <code>748 commits</code><br>
   <code>16 upstream PRs</code> · <code>11 merged</code> · <code>10 repos</code>
 </p>
 <!-- STATS:END -->
@@ -310,5 +310,5 @@ B.Tech in Information Technology, Bundelkhand Institute of Engineering and Techn
 </p>
 
 <!-- UPDATED:START -->
-<p align="center"><sub>Stats refreshed 30 Nov 2026 by GitHub Actions.</sub></p>
+<p align="center"><sub>Stats refreshed 07 Dec 2026 by GitHub Actions.</sub></p>
 <!-- UPDATED:END -->
